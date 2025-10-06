@@ -1,0 +1,9 @@
+algorithm,n,median_time_ms,median_comparisons,median_swaps_or_moves
+ShellSort,100,0,737,434
+ShellSort,1000,0,13726,8725
+ShellSort,10000,1,234084,163062
+ShellSort,100000,14,3875318,2949753
+HeapSort,100,0,1025,579
+HeapSort,1000,0,16838,9083
+HeapSort,10000,1,235437,124259
+HeapSort,100000,12,3019516,1574812
